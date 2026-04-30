@@ -1,0 +1,15 @@
+Question 1: line fitting
+
+Input rows: 100
+
+Q1(a) Total least squares on first line:
+  -0.773562 x +0.633721 y +3.794192 = 0; y = +1.220666 x -5.987165
+  RMSE perpendicular residual: 0.501378
+  Mean absolute perpendicular residual: 0.405888
+
+Q1(b) Sequential RANSAC on all flattened points:
+  RANSAC threshold: 1.0 perpendicular distance units
+  Line 1: inliers=122, +0.429873 x +0.902889 y -1.849723 = 0; y = -0.476108 x +2.048670, RMSE=0.469890
+  Line 2: inliers=81, -0.720688 x +0.693260 y -0.708851 = 0; y = +1.039563 x +1.022490, RMSE=0.405189
+  Line 3: inliers=89, -0.772013 x +0.635606 y +3.824658 = 0; y = +1.214610 x -6.017340, RMSE=0.474461
+  Remaining unassigned points: 8

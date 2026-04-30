@@ -1,0 +1,10 @@
+Question 2: earring size estimation
+
+Focal length: 8.0 mm
+Object distance: 720.0 mm
+Pixel pitch: 0.0022 mm
+Scale: 0.198000 mm/pixel
+
+Measured outer dimensions:
+  Earring 1: 380 px x 399 px = 75.24 mm x 79.00 mm; min enclosing diameter = 83.08 mm
+  Earring 2: 380 px x 398 px = 75.24 mm x 78.80 mm; min enclosing diameter = 82.88 mm

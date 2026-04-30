@@ -1,0 +1,34 @@
+Question 3: image alignment by homography
+
+Image c1 shape: 2279 x 2729
+Image c2 shape: 2315 x 2503
+
+Manual correspondence points:
+  Points used: 8
+  Homography status count: 8
+  Mean absolute difference on valid overlap: 36.272
+  Bright pixels after threshold 40: 1207784
+
+SIFT/RANSAC correspondence points:
+  Keypoints in c1: 3000
+  Keypoints in c2: 3000
+  Good Lowe-ratio matches: 2060
+  RANSAC inliers: 1922
+  Mean absolute difference on valid overlap: 1.227
+  Bright pixels after threshold 40: 5376
+
+Interpretation:
+  Both methods align the boards because the selected/matched points cover the board.
+  The SIFT/RANSAC homography is more robust because it uses many local matches and
+  rejects outliers. Remaining differences are mainly interpolation, slight illumination
+  variation, specular highlights, and edge resampling rather than true missing parts.
+
+Manual homography H_c2_to_c1:
+   0.88525569   0.24276787  -219.04799312
+  -0.24211507   0.88546905   358.42134819
+  -0.00000007   0.00000036   1.00000000
+
+SIFT/RANSAC homography H_c2_to_c1:
+   0.96462208   0.26383063  -290.53771095
+  -0.26378743   0.96464220   477.74269256
+   0.00000002   0.00000002   1.00000000
